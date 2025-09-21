@@ -180,10 +180,10 @@ img {
 
 @media (max-width: 550px) {
   .nav__network {
-    padding: 2px 10px;
+    padding: 2px 15px;
   }
   .nav__link {
-    padding: 0 10px;
+    padding: 0 15px;
   }
   .nav__link .item ul li {
     padding-left: 15px;
@@ -503,6 +503,9 @@ img {
 }
 
 @media (max-width: 750px) {
+  .box {
+    padding: 50px;
+  }
   .box__animal {
     width: 400px;
     height: 120px;
@@ -547,6 +550,9 @@ img {
 }
 
 @media (max-width: 550px) {
+  .box {
+    padding: 30px;
+  }
   .box__animal {
     width: 280px;
     height: 110px;
@@ -579,44 +585,6 @@ img {
   }
   .box__toy img {
     width: 100px;
-  }
-}
-
-@media (max-width: 400px) {
-  .box__animal {
-    width: 220px;
-    height: 80px;
-    margin-bottom: 20px;
-  }
-  .box__animal .animal__title {
-    left: 90px;
-  }
-  .box__animal .animal__title h2 {
-    font-size: 15px;
-  }
-  .box__animal .animal__title button {
-    font-size: 10px;
-    padding: 4px 10px;
-  }
-  .box__animal img {
-    width: 80px;
-  }
-  .box__toy {
-    width: 220px;
-    height: 80px;
-  }
-  .box__toy .toy__title {
-    right: 90px;
-  }
-  .box__toy .toy__title h2 {
-    font-size: 15px;
-  }
-  .box__toy .toy__title button {
-    font-size: 10px;
-    padding: 4px 10px;
-  }
-  .box__toy img {
-    width: 0px;
   }
 }
 
@@ -1014,7 +982,7 @@ img {
 
 @media (max-width: 400px) {
   .container {
-    padding: 50px;
+    padding: 30px;
   }
   .container .title {
     width: 300px;
@@ -1170,6 +1138,9 @@ img {
 }
 
 @media (max-width: 400px) {
+  .contacttelegram {
+    padding: 0px 30px;
+  }
   .contacttelegram .article p {
     margin-left: 10px;
     font-size: 15px;
